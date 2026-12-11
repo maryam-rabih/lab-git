@@ -1,2 +1,8 @@
 # lab-git
-Laboratorio 3 - HPC-Bio - Máster de Bioinformática
+Laboratorio 3: Control de versiones con Git y GitHub.
+
+- Asignatura: HCP-Bio
+- Máster de Bioinfotmática
+- Universidad de Murcia
+- Curso académico: 2026-2027
+- Autora: Maryam Rabih
